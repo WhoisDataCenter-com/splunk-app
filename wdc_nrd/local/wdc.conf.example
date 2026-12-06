@@ -1,0 +1,3 @@
+# Copy to wdc.conf and fill in. Do not commit your real key.
+[api]
+api_key = YOUR_API_KEY
