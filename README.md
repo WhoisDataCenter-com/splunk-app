@@ -1,4 +1,4 @@
-# splunk-app — WHOIS Data Center NRD for Splunk
+# Splunk App
 
 Splunk app that loads the daily **newly registered domains** feed from WHOIS Data Center, so you can match them against DNS, proxy and email logs.
 
