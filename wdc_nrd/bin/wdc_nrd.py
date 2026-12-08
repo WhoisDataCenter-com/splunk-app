@@ -2,6 +2,10 @@
 """Splunk scripted input: prints yesterday's newly registered domains (WHOIS Data Center) as JSON lines."""
 import configparser, csv, datetime as dt, io, json, os, sys, urllib.parse, urllib.request, zipfile
 
+_opener = urllib.request.build_opener()
+_opener.addheaders = [("User-Agent", "wdc-splunk-app/0.1")]
+urllib.request.install_opener(_opener)
+
 API = "https://api.whoisdatacenter.com/v4/download/nrd"
 FIELDS = ["domain_name", "create_date", "update_date", "expiry_date", "query_time",
           "domain_registrar_name", "registrant_country"]
